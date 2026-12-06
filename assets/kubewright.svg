@@ -5,7 +5,9 @@
     .child { fill: none; stroke: #326CE5; stroke-width: 2.5; stroke-linejoin: round; }
     .wordmark { fill: #14213D; }
     .subtitle { fill: #5B6475; }
+    .bg { fill: #FFFFFF; }
     @media (prefers-color-scheme: dark) {
+      .bg { fill: #0D1117; }
       .ref { stroke: #6E9BF5; }
       .owner { fill: #6E9BF5; }
       .child { stroke: #6E9BF5; }
@@ -13,6 +15,10 @@
       .subtitle { fill: #A3ACBA; }
     }
   </style>
+
+  <!-- A background of its own, so the text is readable on any page: some
+       viewers (GitHub on mobile) pick light colours on a dark page. -->
+  <rect class="bg" x="0" y="0" width="390" height="96" rx="16"/>
 
   <!-- Mark: an owner object (filled heptagon) with three resources it owns (outlined heptagons), joined by owner references -->
   <g transform="translate(16 24)">
