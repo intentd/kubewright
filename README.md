@@ -256,7 +256,7 @@ A good change:
 - writes through `apply.Typed` or `apply.Object`, not its own patch
 - adds a test with `TestBuild` and `TestLifecycle`, as the existing kinds do
 
-`go test ./...` runs every kind against the fake clientset.
+`make test` runs every kind against the fake clientset.
 
 ## License
 
